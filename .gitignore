@@ -33,6 +33,18 @@ migrate_working_dir/
 /build/
 /coverage/
 
+# Environment Variables
+.env
+
+# Supabase Local
+supabase/.temp/
+supabase/.branch
+
+# Temp Files
+*.tmp
+*.temp
+*~
+
 # Symbolication related
 app.*.symbols
 
